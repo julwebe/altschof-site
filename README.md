@@ -41,3 +41,9 @@ Leave this repo’s `CNAME` file as `www.altschhof.ch`.
 - Familie Etienne und Annemie Straumann, Altshof 2, 8566 Engelswilen / Dotnacht, Kemmental TG
 - [071 699 10 81](tel:+41716991081)
 - [info@altschhof.ch](mailto:info@altschhof.ch)
+
+## Preview before the DNS change
+
+Because this repo has a `CNAME` for `www.altschhof.ch`, [https://julwebe.github.io/altschof-site/](https://julwebe.github.io/altschof-site/) already redirects to that domain. Until the Hostpoint records above are changed, that address still shows the old Page Builder site.
+
+The new site is already built on GitHub Pages and will go live on `www.altschhof.ch` as soon as DNS is pointed. Until then, review the source in this repository, or open `index.html` locally (no build step).
