@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seite nicht gefunden – Altschhof</title>
+  <style>
+    body { font-family: Muli, "Segoe UI", sans-serif; margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f4f6f3; color: #222; text-align: center; padding: 2rem; }
+    h1 { color: #0c5b03; margin: 0 0 0.6rem; }
+    a { color: #0c5b03; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Seite nicht gefunden</h1>
+    <p>Die gewünschte Seite gibt es auf dem Altschhof nicht.</p>
+    <p><a id="home" href="/">Zur Startseite</a></p>
+  </div>
+  <script>
+    (function () {
+      var path = location.pathname;
+      var home = path.indexOf("/altschof-site/") === 0 ? "/altschof-site/" : "/";
+      document.getElementById("home").setAttribute("href", home);
+    })();
+  </script>
+</body>
+</html>
